@@ -20,6 +20,7 @@
     "vite": "^8.4.0"
   },
   "dependencies": {
+    "@fontsource/barlow-semi-condensed": "^5.3.1",
     "@google/genai": "^3.6.1",
     "json2csv": "^6.0.0-alpha.2",
     "pdf-lib": "^1.17.1",
