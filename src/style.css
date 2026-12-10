@@ -310,6 +310,18 @@ button:focus-visible {
   font-size: 1.1rem;
 }
 
+.build-info {
+  align-items: center;
+  text-align: center;
+  gap: 0.15rem;
+  font-size: 0.8rem;
+  opacity: 0.85;
+}
+
+.build-info time {
+  font-variant-numeric: tabular-nums;
+}
+
 /* Custom toggle switch styling for filter and history options. */
 .menu-section input[type="checkbox"] {
   appearance: none;

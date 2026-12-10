@@ -1,3 +1,17 @@
+const buildDate = import.meta.env.VITE_BUILD_DATE;
+
+const formattedBuildDate = buildDate
+  ? new Intl.DateTimeFormat("de-DE", {
+      timeZone: "Europe/Berlin",
+      day: "2-digit",
+      month: "2-digit",
+      year: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+      hourCycle: "h23",
+    }).format(new Date(buildDate)) + " Uhr"
+  : "Entwicklungsmodus";
+
 function SettingsMenu({
   categories,
   isOpen,
@@ -63,6 +77,16 @@ function SettingsMenu({
           checked={settings.avoidDuplicates}
           onChange={(value) => onUpdateSetting("avoidDuplicates", value)}
         />
+      </div>
+      <div className="menu-section build-info">
+        <span>Build-Datum</span>
+        {buildDate ? (
+          <time dateTime={buildDate}>
+            {formattedBuildDate}
+          </time>
+        ) : (
+          <span>{formattedBuildDate}</span>
+        )}
       </div>
     </div>
   );
