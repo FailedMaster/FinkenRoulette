@@ -50,7 +50,7 @@ For each beer found in the Quickfinder:
 ### STEP 3: Formatting & Output Rules
 - 'id': Assign sequential IDs starting from 'BD001', 'BD002', 'BD003', etc., in the exact order the beers appear in the Quickfinder index.
 - 'name': The clean, exact name of the beer.
-- 'category': Must be one of: "Fassbiere", "Dosenbiere", or "Flaschenbiere".
+- 'category': Must be one of: "Fassbiere", "Dosenbiere", or "Flaschenbiere". Default is "Flaschenbiere".
 - 'page': The page reference string or integer found in the Quickfinder (e.g., "Seite 12" or 12).
 - 'description': The full descriptive text found on the detail page for this beer.
 - 'sizes': All available volumes for the beer, joined with a slash "/" (e.g., "0,33l/0,5l").
