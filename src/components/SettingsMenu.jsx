@@ -13,6 +13,7 @@ const formattedBuildDate = buildDate
   : "Entwicklungsmodus";
 
 function SettingsMenu({
+  totalBeerCount,
   categories,
   isOpen,
   onClearHistory,
@@ -27,6 +28,11 @@ function SettingsMenu({
       className={`overlay${isOpen ? "" : " hidden"}`}
       aria-label="Einstellungen"
     >
+      {Number.isSafeInteger(totalBeerCount) && totalBeerCount > 0 && (
+        <div className="menu-section beer-count">
+          {totalBeerCount} Biere
+        </div>
+      )}
       <div className="menu-section">
         <h2>Kategorien</h2>
         <div id="category-checkboxes">
