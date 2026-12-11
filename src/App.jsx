@@ -9,6 +9,7 @@ import "./style.css";
 function App() {
   const [overlay, setOverlay] = useState(null);
   const {
+    totalBeerCount,
     categories,
     clearHistory,
     history,
@@ -66,6 +67,7 @@ function App() {
       />
 
       <SettingsMenu
+        totalBeerCount={totalBeerCount}
         categories={categories}
         isOpen={overlay === "menu"}
         onClearHistory={clearHistory}

@@ -322,6 +322,10 @@ button:focus-visible {
   font-variant-numeric: tabular-nums;
 }
 
+.beer-count {
+  text-align: center;
+}
+
 /* Custom toggle switch styling for filter and history options. */
 .menu-section input[type="checkbox"] {
   appearance: none;

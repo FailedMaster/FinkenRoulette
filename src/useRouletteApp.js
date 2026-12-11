@@ -11,6 +11,7 @@ import {
 
 function useRouletteApp() {
   const [beers, setBeers] = useState([]);
+  const totalBeerCount = Number(beers.at(-1)?.id.replace(/^BD/, ""));
   const [settings, setSettings] = useState(DEFAULT_SETTINGS);
   const [history, setHistory] = useState([]);
   const historyRef = useRef(history);
@@ -190,6 +191,7 @@ function useRouletteApp() {
   }
 
   return {
+    totalBeerCount,
     categories,
     clearHistory,
     history,
